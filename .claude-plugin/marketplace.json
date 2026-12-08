@@ -1,0 +1,17 @@
+{
+  "name": "humanize-skill",
+  "description": "The humanize skill: rewrite text so it reads like a person wrote it.",
+  "owner": {
+    "name": "coolblueyoshi",
+    "url": "https://github.com/coolblueyoshi"
+  },
+  "plugins": [
+    {
+      "name": "humanize",
+      "source": "./",
+      "description": "Rewrite text so it reads like a person wrote it. Run /humanize:humanize followed by your text.",
+      "category": "writing",
+      "tags": ["humanize", "writing", "rewrite"]
+    }
+  ]
+}

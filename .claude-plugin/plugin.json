@@ -1,0 +1,14 @@
+{
+  "name": "humanize",
+  "displayName": "Humanize",
+  "version": "1.0.0",
+  "description": "Rewrite text so it reads like a person wrote it. Native rewrite by default, optional CleverFiles API backend with your own key.",
+  "author": {
+    "name": "coolblueyoshi",
+    "url": "https://github.com/coolblueyoshi"
+  },
+  "homepage": "https://github.com/coolblueyoshi/humanize-skill",
+  "repository": "https://github.com/coolblueyoshi/humanize-skill",
+  "license": "MIT",
+  "keywords": ["humanize", "writing", "rewrite", "ai-writing", "style"]
+}

@@ -1,0 +1,8 @@
+{
+  "01-ai-blog": {"title": "AI-sounding blog paragraph", "lang": "en", "flags": "", "must_keep": ["GitLab", "2014"]},
+  "02-linkedin-post": {"title": "LinkedIn post", "lang": "en", "flags": "", "must_keep": ["Northwind Analytics", "Head of Growth", "Contoso", "Priya Raman", "#Growth", "#Leadership", "#NewBeginnings", "#Startups"]},
+  "03-email-pt": {"title": "Business email (Brazilian Portuguese)", "lang": "pt", "flags": "", "must_keep": ["Assunto:", "Mariana", "Atlas", "R$ 48.500", "14 de março", "1º de abril", "Rafael Costa"]},
+  "04-markdown-doc": {"title": "Markdown doc with headers, links and code", "lang": "en", "flags": "", "must_keep": ["Tidewater", "**Version tracking:**", "**Rollbacks:**", "**Dry runs:**"]},
+  "05-spanish": {"title": "Spanish text", "lang": "es", "flags": "", "must_keep": ["Organización Mundial de la Salud", "400 gramos"]},
+  "06-numbers-quotes": {"title": "Numbers, quotes and a citation", "lang": "en", "flags": "--style clear", "must_keep": ["Dana Whitfield", "Marcus Lee", "Q1 2024", "Q3 2025", "[2]"]}
+}
