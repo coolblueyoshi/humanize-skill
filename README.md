@@ -39,7 +39,7 @@ The command is **`/humanize`**. To install it for a single project instead, copy
 
 ### Claude apps (claude.ai, desktop, mobile)
 
-Download `humanize.zip` from the [latest release](https://github.com/coolblueyoshi/humanize-skill/releases/latest), or zip the `skills/humanize` folder yourself. Then upload it as a custom skill from the Skills section of your Claude settings (see [Anthropic's help center](https://support.claude.com) if you can't find it; custom skills need code execution turned on). In the apps, ask "humanize this: …" or type `/humanize` if your app shows skills in the slash menu. The frontmatter only uses fields the apps accept.
+Download [`dist/humanize.zip`](https://github.com/coolblueyoshi/humanize-skill/raw/main/dist/humanize.zip) (or zip the `skills/humanize` folder yourself). Then upload it as a custom skill from the Skills section of your Claude settings (see [Anthropic's help center](https://support.claude.com) if you can't find it; custom skills need code execution turned on). In the apps, ask "humanize this: …" or type `/humanize` if your app shows skills in the slash menu. The frontmatter only uses fields the apps accept.
 
 ---
 
@@ -126,7 +126,8 @@ humanize-skill/
 ├── skills/humanize/scripts/clever_api.py   optional API backend (stdlib only)
 ├── skills/humanize/scripts/chunk.py        paragraph-aware chunking (stdlib only)
 ├── tests/                            pytest: chunking, API client (mocked HTTP), fallback
-└── evals/                            6 samples, outputs, checker, results.md
+├── evals/                            6 samples, outputs, checker, results.md, e2e/ install check
+└── dist/humanize.zip                 the skill folder, zipped for upload to the Claude apps
 ```
 
 ```bash

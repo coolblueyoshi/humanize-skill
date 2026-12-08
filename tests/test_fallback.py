@@ -107,3 +107,18 @@ def test_manifests_are_consistent():
     (entry,) = market["plugins"]
     assert entry["name"] == plugin["name"]
     assert entry["source"] == "./"
+
+
+def test_dist_zip_matches_skill_folder():
+    """dist/humanize.zip (for upload to the Claude apps) must match skills/humanize."""
+    import zipfile
+    zpath = ROOT / "dist" / "humanize.zip"
+    with zipfile.ZipFile(zpath) as z:
+        zipped = {n: z.read(n) for n in z.namelist() if not n.endswith("/")}
+    on_disk = {
+        str(p.relative_to(SKILL_DIR.parent)): p.read_bytes()
+        for p in SKILL_DIR.rglob("*")
+        if p.is_file() and "__pycache__" not in p.parts
+    }
+    assert zipped == on_disk, "rebuild dist/humanize.zip (see CONTRIBUTING.md)"
+    assert all(n.startswith("humanize/") for n in zipped)

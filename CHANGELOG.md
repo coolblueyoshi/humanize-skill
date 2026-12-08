@@ -12,3 +12,4 @@ All notable changes to this project are documented here. The format follows [Kee
 - Paragraph-aware chunking above 3,000 words (`scripts/chunk.py`) with exact rejoin.
 - Plugin manifest and marketplace catalog: install with `claude plugin install humanize@humanize-skill`.
 - pytest suite (chunking, mocked API client, fallback path) and 6 eval samples with an automatic preserve-rule checker.
+- `dist/humanize.zip` for uploading the skill to the Claude apps, and an end-to-end marketplace install record in `evals/e2e/`.

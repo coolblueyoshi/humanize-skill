@@ -34,4 +34,11 @@ Never add code, instructions or docs that automate the cleverhumanizer.ai websit
 
 ## Releases
 
-Bump `version` in `.claude-plugin/plugin.json` and `metadata.version` in `SKILL.md`, add a `CHANGELOG.md` entry, tag `vX.Y.Z`, and attach a fresh `humanize.zip` (the `skills/humanize` folder) to the GitHub release.
+Bump `version` in `.claude-plugin/plugin.json` and `metadata.version` in `SKILL.md`, add a `CHANGELOG.md` entry, and tag `vX.Y.Z`.
+
+Whenever anything in `skills/humanize/` changes, rebuild the app upload zip (a test fails if you forget):
+
+```bash
+rm -f dist/humanize.zip
+cd skills && find humanize -name __pycache__ -prune -o -type f -print | sort | zip -q -X -D ../dist/humanize.zip -@
+```
